@@ -6,14 +6,14 @@ Por ele sempre focar na influencia que ele teve enquanto crescia suas musica tem
 
 ##  Curiosidades:
 
-Ele criou a música para a versão atualizada de 2005 de Space Mountain na Disneylândia.
+- Ele criou a música para a versão atualizada de 2005 de Space Mountain na Disneylândia.
 
-Ele é o primeiro compositor de videogame a ser indicado ao Oscar. Venceu em 2009 pela aclamada trilha sonora de Up - Altas Aventuras (2009).
+- Ele é o primeiro compositor de videogame a ser indicado ao Oscar. Venceu em 2009 pela aclamada trilha sonora de Up - Altas Aventuras (2009).
 
-Seu sobrenome é pronunciado "juh-kee-no".
+- Seu sobrenome é pronunciado "juh-kee-no".
 
-Foi indicado para Compositor de Cinema do Ano em 2004, 2007, 2009 e 2011 pela International Film Music Critics Association. Ele só ganhou o prêmio em 2004.
+- Foi indicado para Compositor de Cinema do Ano em 2004, 2007, 2009 e 2011 pela International Film Music Critics Association. Ele só ganhou o prêmio em 2004.
 
-Ele tem 3 filhos, sendo um deles Mick Giacchino que participou de 4 Eps da mini serie Pinguin.
+- Ele tem 3 filhos, sendo um deles Mick Giacchino que participou de 4 Eps da mini serie Pinguin.
 
-Formou-se na Escola de Artes Visuais com BFA em Cinema e Vídeo em 1990.
+- Formou-se na Escola de Artes Visuais com BFA em Cinema e Vídeo em 1990.
