@@ -10,3 +10,16 @@
 
 
 ![image](https://github.com/user-attachments/assets/c1f1712c-73f6-4afc-88a4-485a42994277)
+
+
+## Os Incríveis
+<h3>Os Incríveis é o primeiro filme da Pixar com trilha sonora de Giacchino</h3>
+
+![image](https://github.com/user-attachments/assets/84986bfa-d51a-4306-86b5-768a434a8c78)
+
+
+## Ratatouille
+<h3> Ratatouille é o álbum da trilha sonora do filme homônimo da Disney/Pixar de 2007, composto por Michael Giacchino.</h3>
+
+
+![image](https://github.com/user-attachments/assets/1540eb0a-23ba-4de7-b39b-01d50f627bf2)
