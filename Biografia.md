@@ -4,9 +4,4 @@ Michael Giacchino nasceu no dia 10 de outubro de 1967 no estado de Nova Jersey, 
 
  Sua participação no mundo dos games é bem ampla e traz diversos clássicos do games como Legend of Illusion, The Lion King, Medal of Honor, Black, Call of Duty entre outros diversos jogos principalmente afilados a Disney. 
 
- 
-https://bdjogos.com.br/pessoa.php?id=1250 
- 
-https://www.imdb.com/name/nm0315974/ 
- 
-https://open.spotify.com/intl-pt/artist/4kLvhMAuCloLxoP1aVM7Lr 
+
