@@ -29,3 +29,15 @@
 <h3> Giacchino fez o Main Theme da Soundtrack original de Black da EA games </h3>
 
 ![image](https://github.com/user-attachments/assets/14eb1290-f3c2-4dba-987e-3788c75e81e1)
+
+
+## The Medal of Honor
+<h3> Uma composição feita por Michael e a EA games Soundtrack </h3>
+
+![image](https://github.com/user-attachments/assets/09237b6c-9de8-4259-8138-ba838d5cfb95)
+
+
+## Mission: Impossible III
+<H3>Ao contrário dos dois filmes anteriores da série, nenhum álbum foi lançado contendo a música contemporânea do filme.</H3>
+
+![image](https://github.com/user-attachments/assets/69f50357-50bb-4f60-aeac-f19a5e20630f)
