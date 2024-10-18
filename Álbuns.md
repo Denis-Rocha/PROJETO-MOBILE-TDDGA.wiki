@@ -23,3 +23,9 @@
 
 
 ![image](https://github.com/user-attachments/assets/1540eb0a-23ba-4de7-b39b-01d50f627bf2)
+
+
+## Black
+<h3> Giacchino fez o Main Theme da Soundtrack original de Black da EA games </h3>
+
+![image](https://github.com/user-attachments/assets/14eb1290-f3c2-4dba-987e-3788c75e81e1)
