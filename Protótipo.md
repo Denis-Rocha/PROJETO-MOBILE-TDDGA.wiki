@@ -1,5 +1,5 @@
 Protótipo do aplicativo
-## Menu Principal
+### Menu Principal
 
 ![image](https://github.com/user-attachments/assets/c2bc0907-9eb6-44a6-aebb-5f289abb4dd3)
 
