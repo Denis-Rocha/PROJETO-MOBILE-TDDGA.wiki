@@ -1,4 +1,4 @@
-Michael Giacchino
+## Michael Giacchino
 
 Michael Giacchino nasceu no dia 10 de outubro de 1967 no estado de Nova Jersey, EUA, ele é compositor e ator muito aclamado pelos seus diversos trabalhos, principalmente de composições como: “Married Life” e “Stuff we Did” do filme Up da Dysney e Pixar, além de trabalhos como a composição musical do filme Batman de 2022 dirigido por Matt Revves. 
 
