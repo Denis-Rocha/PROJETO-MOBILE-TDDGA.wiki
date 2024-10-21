@@ -60,7 +60,7 @@ Protótipo do aplicativo
 
 ![image](https://github.com/user-attachments/assets/9c4cf681-2304-40be-bd70-8e3531bd35aa)
 
-- Tela focada em mostrar um pouco mais sobre o profissional e suas curiosidade.
+- Tela focada em mostrar um pouco mais sobre o profissional e suas curiosidades.
 
 <h2> Text </h2>
 
