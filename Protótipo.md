@@ -1,5 +1,5 @@
 Protótipo do aplicativo
-### Menu Principal
+# Menu Principal
 
 ![image](https://github.com/user-attachments/assets/c2bc0907-9eb6-44a6-aebb-5f289abb4dd3)
 
@@ -11,7 +11,7 @@ Protótipo do aplicativo
 <h2> Text </h2>
 - Text é o widget estará localizado na parte superior da tela onde ficara o nome do profissional.
 
-## Biografia
+# Biografia
 
 ![image](https://github.com/user-attachments/assets/6fdbc6b2-217a-4aae-a3ce-55de455a3d1e)
 
@@ -33,7 +33,7 @@ Protótipo do aplicativo
 
 - Um icon que vai ser utilizado para voltar para a tela de menu
 
-## Álbuns
+# Álbuns
 
 ![image](https://github.com/user-attachments/assets/006cf672-a35f-48d3-bd4e-4a5a5702f7e9)
 
