@@ -15,7 +15,7 @@ Protótipo do aplicativo
 
 ![image](https://github.com/user-attachments/assets/6fdbc6b2-217a-4aae-a3ce-55de455a3d1e)
 
-- Nessa tela vamos ter um resumo da história do Michael Giacchino, como uma imagem dele no centro da tela, logo abaixo vamos usar widget SingleChildScrollView para rolar a tela na vertical. No canto inferior direito usamos um IconButton para para voltar a tela de Menu.
+- Nessa tela vamos ter um resumo da história do Michael Giacchino, como uma imagem dele no centro da tela, logo abaixo vamos usar widget SingleChildScrollView para rolar a tela na vertical. No canto inferior direito usamos um IconButton para voltar a tela de Menu.
 
 <h2> image </h2>
 
