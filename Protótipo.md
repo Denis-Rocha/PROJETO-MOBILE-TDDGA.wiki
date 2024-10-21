@@ -39,7 +39,7 @@ Protótipo do aplicativo
 
 - Nessa parte vamos usar SingleChildScrollView na horizontal para passar as imagens de alguns álbuns feitos por Michael Giacchino, manteremos o IconButton para voltar a tela de menu.
 
-<h2> imagem </h2>
+<h2> image </h2>
 
 - Vamos colocar imagens de alguns álbuns usando esse widget.
 
@@ -54,3 +54,18 @@ Protótipo do aplicativo
 <h2> IconButton </h2>
 
 - Um icon de seta utilizado para voltar para a tela de menu
+
+
+# Curiosidade
+
+![image](https://github.com/user-attachments/assets/9c4cf681-2304-40be-bd70-8e3531bd35aa)
+
+- Tela focada em mostrar um pouco mais sobre o profissional e suas curiosidade.
+
+<h2> Text </h2>
+
+- Vai ser o widget que vai permitir escrever os textos sobre o profissional
+
+<h2> IconButton </h2>
+
+- Um icon que vai ser utilizado para voltar para a tela de menu
