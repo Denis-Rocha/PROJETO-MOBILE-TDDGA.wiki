@@ -612,7 +612,7 @@ class Pre extends StatelessWidget {
 ![image](https://github.com/user-attachments/assets/9f4d4bbc-d1cc-4d7e-ac41-7dcc5d36ac95)
 
 
-## Tela Personagens
+## Tela Curiosidades
 A estrutura e estilo da interface inclui:
 
 AppBar Personalizada: O cabeçalho exibe o título "Curiosidades" com fundo rosa claro, criando uma identidade visual que harmoniza com a paleta de cores.
